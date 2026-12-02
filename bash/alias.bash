@@ -269,3 +269,4 @@ PROMPT_COMMAND="share_history; $PROMPT_COMMAND"
 # bashのプロセスを終了する時に、メモリ上の履歴を履歴ファイルに追記する、という動作を停止する
 # （history -aによって代替されるため）
 shopt -u histappend
+alias ghqp='ghq list -p | fzf | tr -d "\n" | xclip -selection clipboard'
